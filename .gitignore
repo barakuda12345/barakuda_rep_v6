@@ -169,3 +169,6 @@ cython_debug/
 
 # игнорируем директрорию с html анализами
 /barakuda_notebook/eda_1_exploratory_data_analysis_introduction_algorithms_and_methods/html_profile/wine-pandas-profiling.html
+
+# игнорируем готовый датасет для примера
+/barakuda_notebook/eda_2_math_statistics_in_eda_context/data/wine_cleared_default.csv
