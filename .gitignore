@@ -172,3 +172,6 @@ cython_debug/
 
 # игнорируем готовый датасет для примера
 /barakuda_notebook/eda_2_math_statistics_in_eda_context/data/wine_cleared_default.csv
+
+# игнорируем датасет
+/barakuda_notebook/eda_3_feature_engineering/data/
